@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Flujo de cobro con Yape en SofApp: el cliente paga, Android recibe la notificación, SofApp la lee, confirma la venta con voz e imprime el ticket">
+  <title>SofApp: confirmación automática de pagos Yape</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14002b"/><stop offset="1" stop-color="#001933"/>
+    </linearGradient>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .t{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
+      .m{font-family:'Cascadia Code',Consolas,monospace}
+      .box rect{fill:#0a1e36;stroke-width:2}
+      .box text.h{fill:#fff;font-size:15px;font-weight:700}
+      .box text.s{fill:#b9c7d8;font-size:12px}
+      .wire{stroke:#a259ff;stroke-width:2.5;fill:none;stroke-dasharray:6 6;animation:fw .8s linear infinite;opacity:.7}
+      @keyframes fw{to{stroke-dashoffset:-12}}
+      .hl{animation:hl 5s ease-in-out infinite;opacity:.15}
+      .b1 .hl{animation-delay:0s}.b2 .hl{animation-delay:1s}.b3 .hl{animation-delay:2s}.b4 .hl{animation-delay:3s}.b5 .hl{animation-delay:4s}
+      @keyframes hl{0%,100%{opacity:.12}10%{opacity:.6}25%{opacity:.12}}
+      .toast{animation:toast 5s ease-in-out infinite}
+      @keyframes toast{0%,55%{opacity:0;transform:translateY(8px)}65%,90%{opacity:1;transform:none}100%{opacity:0}}
+    </style>
+  </defs>
+  <rect width="1000" height="250" rx="16" fill="url(#bg)"/>
+  <text x="30" y="36" class="t" font-size="17" font-weight="700" fill="#fff">SofApp · confirmación automática de pagos Yape</text>
+  <text x="970" y="36" class="m" font-size="13" fill="#c9a6ff" text-anchor="end">Flutter + Kotlin nativo · 100% offline</text>
+
+  <path id="w" class="wire" d="M175 125 H825"/>
+  <circle r="8" fill="#c9a6ff" filter="url(#g)">
+    <animateMotion dur="5s" repeatCount="indefinite"><mpath href="#w"/></animateMotion>
+  </circle>
+
+  <g class="box b1" transform="translate(30 85)"><rect class="hl" width="150" height="80" rx="12" fill="#a259ff"/><rect width="150" height="80" rx="12" stroke="#a259ff"/><text class="h t" x="75" y="35" text-anchor="middle">Cliente</text><text class="s t" x="75" y="56" text-anchor="middle">paga con Yape/Plin</text></g>
+  <g class="box b2" transform="translate(222 85)"><rect class="hl" width="150" height="80" rx="12" fill="#a259ff"/><rect width="150" height="80" rx="12" stroke="#a259ff"/><text class="h t" x="75" y="35" text-anchor="middle">Android</text><text class="s t" x="75" y="56" text-anchor="middle">llega notificación</text></g>
+  <g class="box b3" transform="translate(414 85)"><rect class="hl" width="150" height="80" rx="12" fill="#00d4ff"/><rect width="150" height="80" rx="12" stroke="#00d4ff"/><text class="h t" x="75" y="35" text-anchor="middle">Listener Kotlin</text><text class="s t" x="75" y="56" text-anchor="middle">lee monto y nombre</text></g>
+  <g class="box b4" transform="translate(606 85)"><rect class="hl" width="150" height="80" rx="12" fill="#0ae98a"/><rect width="150" height="80" rx="12" stroke="#0ae98a"/><text class="h t" x="75" y="35" text-anchor="middle">SofApp</text><text class="s t" x="75" y="56" text-anchor="middle">confirma la venta</text></g>
+  <g class="box b5" transform="translate(798 85)"><rect class="hl" width="170" height="80" rx="12" fill="#0ae98a"/><rect width="170" height="80" rx="12" stroke="#0ae98a"/><text class="h t" x="85" y="35" text-anchor="middle">Ticket térmico</text><text class="s t" x="85" y="56" text-anchor="middle">58/80 mm · WhatsApp</text></g>
+
+  <g class="toast">
+    <rect x="300" y="190" width="400" height="38" rx="19" fill="#0ae98a" fill-opacity=".14" stroke="#0ae98a"/>
+    <text x="500" y="214" class="t" font-size="15" fill="#d7fff0" text-anchor="middle">🔊 "Recibiste 10 soles de Juan P." — venta pagada ✓</text>
+  </g>
+</svg>

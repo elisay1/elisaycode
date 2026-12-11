@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="ElisayCode — Eli Castañeda: Full Stack, Móvil, DevOps, Datos e IA desde Perú">
+  <title>ElisayCode — Eli Castañeda · Full Stack · Móvil · DevOps · Datos · IA</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020b16"/>
+      <stop offset="1" stop-color="#001933"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0ae98a"/>
+      <stop offset="0.5" stop-color="#00d4ff"/>
+      <stop offset="1" stop-color="#0ae98a"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#0ae98a" stroke-opacity="0.07"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="40 40" dur="4s" repeatCount="indefinite"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#0ae98a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0ae98a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2">
+      <stop offset="0" stop-color="#00d4ff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .m{font-family:'Cascadia Code','Fira Code',Consolas,monospace}
+      .chip rect{fill:#04263f;stroke:#0ae98a;stroke-opacity:.55}
+      .chip text{fill:#d7fff0;font-size:15px;font-weight:600}
+      .f1{animation:fl 5s ease-in-out infinite}
+      .f2{animation:fl 6s ease-in-out infinite -1.5s}
+      .f3{animation:fl 5.5s ease-in-out infinite -3s}
+      .f4{animation:fl 6.5s ease-in-out infinite -2s}
+      @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+      .in{opacity:0;animation:in .9s ease-out forwards}
+      .d1{animation-delay:.2s}.d2{animation-delay:.6s}.d3{animation-delay:1s}
+      @keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+      .cur{animation:bl 1s steps(1) infinite}
+      @keyframes bl{50%{opacity:0}}
+      .typed{clip-path:inset(0 100% 0 0);animation:ty 3.2s steps(34) 1.2s forwards}
+      @keyframes ty{to{clip-path:inset(0 0 0 0)}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <circle cx="180" cy="80" r="220" fill="url(#glow)">
+    <animate attributeName="r" values="200;240;200" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1050" cy="290" r="200" fill="url(#glow2)">
+    <animate attributeName="r" values="220;180;220" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- scan line -->
+  <rect x="0" y="0" width="1200" height="2" fill="#0ae98a" opacity=".25">
+    <animate attributeName="y" values="0;340;0" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <g class="in d1">
+    <text x="70" y="88" class="m" font-size="17" fill="#0ae98a" opacity=".85">&lt;/&gt; Perú · disponible para trabajo y proyectos</text>
+  </g>
+  <g class="in d2">
+    <text x="66" y="170" class="t" font-size="86" font-weight="800" fill="url(#txt)" letter-spacing="-2">ElisayCode</text>
+  </g>
+  <g class="in d3">
+    <text x="70" y="212" class="t" font-size="22" fill="#e6f7ff">Eli Castañeda · Full Stack · Móvil · DevOps · Datos · IA</text>
+  </g>
+
+  <!-- terminal line -->
+  <g transform="translate(70 248)">
+    <rect width="520" height="44" rx="10" fill="#011223" stroke="#0ae98a" stroke-opacity=".35"/>
+    <text x="18" y="28" class="m" font-size="16" fill="#0ae98a">$</text>
+    <text x="38" y="28" class="m typed" font-size="16" fill="#d7fff0">git push origin main → deploy ✓ 42s</text>
+    <rect x="392" y="13" width="9" height="19" fill="#0ae98a" class="cur" opacity="0">
+      <set attributeName="opacity" to="1" begin="4.4s"/>
+    </rect>
+  </g>
+
+  <!-- floating chips -->
+  <g transform="translate(760 60)"><g class="chip f1"><rect width="110" height="38" rx="19"/><text x="55" y="25" text-anchor="middle" class="t">Go</text></g></g>
+  <g transform="translate(900 40)"><g class="chip f2"><rect width="130" height="38" rx="19"/><text x="65" y="25" text-anchor="middle" class="t">Flutter</text></g></g>
+  <g transform="translate(1050 90)"><g class="chip f3"><rect width="110" height="38" rx="19"/><text x="55" y="25" text-anchor="middle" class="t">Laravel</text></g></g>
+  <g transform="translate(790 130)"><g class="chip f4"><rect width="120" height="38" rx="19"/><text x="60" y="25" text-anchor="middle" class="t">Docker</text></g></g>
+  <g transform="translate(940 150)"><g class="chip f1"><rect width="140" height="38" rx="19"/><text x="70" y="25" text-anchor="middle" class="t">CI / CD</text></g></g>
+  <g transform="translate(770 210)"><g class="chip f3"><rect width="120" height="38" rx="19"/><text x="60" y="25" text-anchor="middle" class="t">Python</text></g></g>
+  <g transform="translate(920 230)"><g class="chip f2"><rect width="150" height="38" rx="19"/><text x="75" y="25" text-anchor="middle" class="t">IA · ML</text></g></g>
+  <g transform="translate(1085 200)"><g class="chip f4"><rect width="90" height="38" rx="19"/><text x="45" y="25" text-anchor="middle" class="t">Yape</text></g></g>
+</svg>
